@@ -25,6 +25,11 @@ const (
 	// DataDrivenVanillaBlocksMandatory is the protocol version where data-driven vanilla blocks are necessary to
 	// not break the vanilla block palette.
 	DataDrivenVanillaBlocksMandatory = Protocol1_26_50
+	// RakNetDiscontinued is the protocol version where the client can't connect to the server by using the RakNet protocol.
+	RakNetDiscontinued = Protocol1_26_60
+	// OffHandJavaParityImplemented is the protocool version where the client can almost fully use the off-hand like in Java
+	// Edition.
+	OffHandJavaParityImplemented = Protocol1_26_70
 )
 
 // featureMap maps feature string IDs to their implementation protocol version.
@@ -66,5 +71,6 @@ func init() {
 	RegisterFeature("custom_dimensions_implemented", CustomDimensionsImplemented)
 	RegisterFeature("nethernet_support_implemented", NetherNetSupportImplemented)
 	RegisterFeature("data_driven_vanilla_blocks_mandatory", DataDrivenVanillaBlocksMandatory)
-	// RakNet discontinuation: 1.26.70/1.26.60
+	RegisterFeature("raknet_discontinued", RakNetDiscontinued)
+	RegisterFeature("offhand_java_parity_implemented", OffHandJavaParityImplemented)
 }

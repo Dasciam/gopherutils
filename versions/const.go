@@ -34,4 +34,5 @@ const (
 	Protocol1_26_45  = 2169
 	Protocol1_26_50  = 2193
 	Protocol1_26_60  = 2225
+	Protocol1_26_70  = 2259
 )
