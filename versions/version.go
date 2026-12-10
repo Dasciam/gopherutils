@@ -89,4 +89,6 @@ func init() {
 	Register(Protocol1_26_40, "1.26.40")
 	Register(Protocol1_26_45, "1.26.45")
 	Register(Protocol1_26_50, "1.26.50")
+	Register(Protocol1_26_60, "1.26.60")
+	Register(Protocol1_26_70, "1.26.70")
 }
